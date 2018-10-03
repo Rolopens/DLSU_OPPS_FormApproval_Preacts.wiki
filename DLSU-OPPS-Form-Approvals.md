@@ -28,7 +28,7 @@ _Add instructions here._
 ### Comment everything!
 Comment on your loops - Describe what its iterating through or its purpose <br>
 Comment your functions by saying what parameters it accepts and what the function does and returns <br>
-Use descriptive variables - Use camel case <br>
+Use descriptive variables - Use camelCase <br>
 Have descriptive commit comments <br>
 Use "req" and "res" for the variable names of request and response <br>
 Use semicolons for readable code <br>
