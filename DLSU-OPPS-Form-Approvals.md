@@ -9,7 +9,7 @@
 **session**<br>
 **cookie-parser**<br>
 **fs**<br>
-**(sqlite module)**<br>
+**sqlite3**<br>
 **crypto**<br>
 
 The latest and stable version of Node which is 8.12.0 as of September 10, 2018. <br/>
