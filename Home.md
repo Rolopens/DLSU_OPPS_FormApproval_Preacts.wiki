@@ -2,12 +2,12 @@
 
 ## Development Stack and Tools
 ### Node.js Dependencies
-**express**
-**path**
-**body-parser**
-**ejs**
-**session**
-**cookie-parser**
-**fs**
-**(sqlite module)**
-**crypto**
+**express** <br>
+**path**<br>
+**body-parser**<br>
+**ejs**<br>
+**session**<br>
+**cookie-parser**<br>
+**fs**<br>
+**(sqlite module)**<br>
+**crypto**<br>
