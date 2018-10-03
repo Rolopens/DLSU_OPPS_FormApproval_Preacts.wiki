@@ -1,4 +1,4 @@
-### Work of the group of:<br>
+### Work of Team Bloo: <br>
 Adrienne Soliven <br>
 Kaye Ng<br>
 Diane Cruz<br>
