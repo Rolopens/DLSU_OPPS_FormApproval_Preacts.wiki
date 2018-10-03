@@ -22,4 +22,15 @@ _****Note: When running the application for the first time, please run npm insta
 ## SQLite Viewer 
 View the database using DB Browser found in http://sqlitebrowser.org/
 ### Instructions for database setup 
-<Add instructions here.>
+_Add instructions here._
+
+## Coding Standards
+### Comment everything!
+Comment on your loops - Describe what its iterating through or its purpose <br>
+Comment your functions by saying what parameters it accepts and what the function does and returns <br>
+Use descriptive variables - Use camel case <br>
+Have descriptive commit comments <br>
+Use "req" and "res" for the variable names of request and response <br>
+Use semicolons for readable code <br>
+**DO NOT PUSH DATABASE AND NODE_MODULE FILES** - will have a .gitignore for this <br>
+Use routers for MVC <br>
