@@ -22,7 +22,8 @@ _****Note: When running the application for the first time, please run npm insta
 ## SQLite Viewer 
 View the database using DB Browser found in http://sqlitebrowser.org/
 ### Instructions for database setup 
-_Add instructions here._
+_type "npm install" upon cloning the repository.  
+Then in the command line, simply type: "node app.js"_
 
 ## Coding Standards
 ### Comment everything!
