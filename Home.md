@@ -11,6 +11,7 @@
 **fs**<br>
 **sqlite3**<br>
 **crypto**<br>
+**mongoose**<br>
 
 The latest and stable version of Node which is 8.12.0 as of September 10, 2018. <br/>
 Download it here: https://nodejs.org/en/ <br/> 
@@ -20,7 +21,9 @@ After installing node, go to the project directory and run: <br/>
 _****Note: When running the application for the first time, please run npm install first after cloning. <br/>****_
 
 ## SQLite Viewer 
-View the database using DB Browser found in http://sqlitebrowser.org/
+View the Sqlite database using DB Browser found in http://sqlitebrowser.org/
+## MongoDB Viewer
+View the mongodb database using ROBO 3T found in https://robomongo.org/download
 ### Instructions for database setup 
 _type "npm install" upon cloning the repository.  
 Then in the command line, simply type: "node app.js"_
