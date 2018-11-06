@@ -12,6 +12,7 @@
 **sqlite3**<br>
 **bcryptjs**<br>
 **mongoose**<br>
+**duration**<br>
 
 The latest and stable version of Node which is 8.12.0 as of September 10, 2018. <br/>
 Download it here: https://nodejs.org/en/ <br/> 
