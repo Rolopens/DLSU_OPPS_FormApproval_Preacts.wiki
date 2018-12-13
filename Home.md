@@ -27,7 +27,9 @@ View the Sqlite database using DB Browser found in http://sqlitebrowser.org/
 View the mongodb database using ROBO 3T found in https://robomongo.org/download
 ### Instructions for database setup 
 _type "npm install" upon cloning the repository.  
-Then in the command line, simply type: "node app.js"_
+Then in the command line, simply type: "node testScripts/test2.js"
+After 30 seconds, cancel the node instance via (ctrl + c) then
+type : "node app.js"_
 
 ## Coding Standards
 ### Comment everything!
